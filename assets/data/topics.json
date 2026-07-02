@@ -1,0 +1,106 @@
+[
+  {
+    "id": "introvert_art",
+    "title": "Искусство: Дали и Сюрреализм",
+    "icon": "🎨",
+    "color": "#D85A30",
+    "lessons_count": 2,
+    "description": "Как понимать скрытые символы на картинах великих сюрреалистов"
+  },
+  {
+    "id": "introvert_psy",
+    "title": "Психология: Эмоциональный интеллект",
+    "icon": "🧠",
+    "color": "#7F77DD",
+    "lessons_count": 2,
+    "description": "Учимся понимать свои эмоции и управлять ими"
+  },
+  {
+    "id": "introvert_cinema",
+    "title": "Кино: Секреты Кристофера Нолана",
+    "icon": "🎬",
+    "color": "#1D9E75",
+    "lessons_count": 2,
+    "description": "Почему Нолан играет со временем и как это работает"
+  },
+  {
+    "id": "introvert_lit",
+    "title": "Литература: Миры Достоевского",
+    "icon": "📚",
+    "color": "#EF9F27",
+    "lessons_count": 2,
+    "description": "Глубина русской души и философские мотивы"
+  },
+  {
+    "id": "space_exploration",
+    "title": "Космос: Тайны Вселенной",
+    "icon": "🚀",
+    "color": "#3B4FE1",
+    "lessons_count": 2,
+    "description": "Черные дыры, марсоходы и поиск жизни за пределами Земли"
+  },
+  {
+    "id": "history_ancient",
+    "title": "История: Загадки Древнего Египта",
+    "icon": "🗿",
+    "color": "#E1B13B",
+    "lessons_count": 2,
+    "description": "Пирамиды, иероглифы и верования великой цивилизации"
+  },
+  {
+    "id": "tech_future",
+    "title": "Технологии: Эра Искусственного Интеллекта",
+    "icon": "🤖",
+    "color": "#00C2FF",
+    "lessons_count": 2,
+    "description": "Как работают нейросети и как они изменят наш мир"
+  },
+  {
+    "id": "philosophy_intro",
+    "title": "Философия: Стоицизм",
+    "icon": "🏛️",
+    "color": "#8E8E8E",
+    "lessons_count": 2,
+    "description": "Искусство сохранять спокойствие в любой ситуации"
+  },
+  {
+    "id": "biology_nature",
+    "title": "Биология: Тайны океана",
+    "icon": "🐋",
+    "color": "#27AEEF",
+    "lessons_count": 2,
+    "description": "Глубоководные существа и экосистема коралловых рифов"
+  },
+  {
+    "id": "chem_elements",
+    "title": "Химия: Мир атомов",
+    "icon": "🧪",
+    "color": "#4CAF50",
+    "lessons_count": 2,
+    "description": "Таблица Менделеева и почему всё вокруг состоит из пустоты"
+  },
+  {
+    "id": "physics_quantum",
+    "title": "Физика: Квантовый мир",
+    "icon": "⚛️",
+    "color": "#9C27B0",
+    "lessons_count": 2,
+    "description": "Коты Шрёдингера, частицы и загадки микромира"
+  },
+  {
+    "id": "prog_python",
+    "title": "Программирование: Python",
+    "icon": "🐍",
+    "color": "#3776AB",
+    "lessons_count": 2,
+    "description": "Основы самого популярного языка программирования"
+  },
+  {
+    "id": "biology_genetics",
+    "title": "Генетика: Код жизни",
+    "icon": "🧬",
+    "color": "#F44336",
+    "lessons_count": 2,
+    "description": "Как ДНК определяет нашу внешность и характер"
+  }
+]
